@@ -169,6 +169,16 @@
   "file": "kimsh-1__deck-factory.gif",
   "still": "kimsh-1__deck-factory.jpg"
  },
+ "makim-414/taster": {
+  "repo": "makim-414/taster",
+  "url": "https://raw.githubusercontent.com/makim-414/taster/HEAD/apps/web/public/compare/after-780.jpg",
+  "alt": "Acme Ledger after: the same headline, text and actions in a two column hero on a",
+  "score": -2.8,
+  "type": "image/jpeg",
+  "bytes": 30056,
+  "file": "makim-414__taster.jpg",
+  "still": "makim-414__taster.jpg"
+ },
  "marcosnovo/unslop-design": {
   "repo": "marcosnovo/unslop-design",
   "url": "https://raw.githubusercontent.com/marcosnovo/unslop-design/HEAD/assets/refil-mapa.gif",
