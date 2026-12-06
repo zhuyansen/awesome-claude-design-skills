@@ -69,6 +69,16 @@
   "file": "beyondtahir__beyondartist.jpg",
   "still": "beyondtahir__beyondartist.jpg"
  },
+ "bhesaniaaarish/glass-design-skills": {
+  "repo": "bhesaniaaarish/glass-design-skills",
+  "url": "https://raw.githubusercontent.com/bhesaniaaarish/glass-design-skills/HEAD/docs/roulette.gif",
+  "alt": "Theme roulette: the same layout in all sixteen glass themes",
+  "score": 2.55,
+  "type": "image/gif",
+  "bytes": 2608011,
+  "file": "bhesaniaaarish__glass-design-skills.gif",
+  "still": "bhesaniaaarish__glass-design-skills.jpg"
+ },
  "byadityaraj/designmd": {
   "repo": "byadityaraj/designmd",
   "url": "https://raw.githubusercontent.com/byadityaraj/designmd/HEAD/examples/stripe.jpg",
@@ -268,6 +278,16 @@
   "bytes": 436236,
   "file": "seungdori__web-stylebook-mcp.jpg",
   "still": "seungdori__web-stylebook-mcp.jpg"
+ },
+ "struqapp/struq-design": {
+  "repo": "struqapp/struq-design",
+  "url": "https://raw.githubusercontent.com/struqapp/struq-design/HEAD/assets/readme/showcase/vuur.webp",
+  "alt": "Vuur, a restaurant site built with the Struq skill, playing its opening and firs",
+  "score": 1.7,
+  "type": "image/webp",
+  "bytes": 2471614,
+  "file": "struqapp__struq-design.jpg",
+  "still": "struqapp__struq-design.jpg"
  },
  "superdesigndev/superdesign-prompts": {
   "repo": "superdesigndev/superdesign-prompts",
