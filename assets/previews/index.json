@@ -139,6 +139,16 @@
   "file": "gregkozakiewicz__roast-my-design-system.jpg",
   "still": "gregkozakiewicz__roast-my-design-system.jpg"
  },
+ "howardz27/poster-generator-skill": {
+  "repo": "howardz27/poster-generator-skill",
+  "url": "https://raw.githubusercontent.com/howardz27/poster-generator-skill/HEAD/examples/poster-grid-en.jpg",
+  "alt": "32 poster styles rendered with GPT-Image arranged in a 4-row by 8-column grid",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 1758397,
+  "file": "howardz27__poster-generator-skill.jpg",
+  "still": "howardz27__poster-generator-skill.jpg"
+ },
  "jakob-meyer/unaverage": {
   "repo": "jakob-meyer/unaverage",
   "url": "https://raw.githubusercontent.com/jakob-meyer/unaverage/HEAD/docs/images/readme-header-light.png",
