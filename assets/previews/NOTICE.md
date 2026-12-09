@@ -7,6 +7,7 @@ authors and stay under the license of the project they come from. To have one re
 | File | Project | License | Original |
 |---|---|---|---|
 | `ABC-xiaoxuan__award-level-web-design.jpg` | [ABC-xiaoxuan/award-level-web-design](https://github.com/ABC-xiaoxuan/award-level-web-design) | MIT | [source](https://raw.githubusercontent.com/ABC-xiaoxuan/award-level-web-design/HEAD/examples/screenshots/09-echo-desktop-demo.png) |
+| `amirmushichge__brand-system-skill.jpg` | [amirmushichge/brand-system-skill](https://github.com/amirmushichge/brand-system-skill) | CC-BY-4.0 | [source](https://raw.githubusercontent.com/amirmushichge/brand-system-skill/HEAD/assets/cover.png) |
 | `arla6ka__design.how.jpg` | [arla6ka/design.how](https://github.com/arla6ka/design.how) | MIT | [source](https://raw.githubusercontent.com/arla6ka/design.how/HEAD/assets/lime.webp) |
 | `avivgerz-hue__unslop.jpg` | [avivgerz-hue/unslop](https://github.com/avivgerz-hue/unslop) | MIT | [source](https://raw.githubusercontent.com/avivgerz-hue/unslop/main/docs/assets/before-after-unslop.png) |
 | `beyondtahir__beyondartist.jpg` | [beyondtahir/beyondartist](https://github.com/beyondtahir/beyondartist) | MIT | [source](https://raw.githubusercontent.com/beyondtahir/beyondartist/HEAD/assets/showcase/front/ideas-dont-behave.jpg) |
