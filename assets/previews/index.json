@@ -179,6 +179,16 @@
   "file": "jmlweb__storybook-vrhythm.jpg",
   "still": "jmlweb__storybook-vrhythm.jpg"
  },
+ "jpoindexter/design-md-extractor": {
+  "repo": "jpoindexter/design-md-extractor",
+  "url": "https://raw.githubusercontent.com/jpoindexter/design-md-extractor/HEAD/docs/images/demo.gif",
+  "alt": "Design MD Extractor — extracting a site's design system into tokens, exports, an",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4791264,
+  "file": "jpoindexter__design-md-extractor.gif",
+  "still": "jpoindexter__design-md-extractor.jpg"
+ },
  "justskill-ai/justskill-design": {
   "repo": "justskill-ai/justskill-design",
   "url": "https://raw.githubusercontent.com/justskill-ai/justskill-design/HEAD/docs/justskill-demo.gif",
