@@ -31,6 +31,7 @@ authors and stay under the license of the project they come from. To have one re
 | `nolangz__pixel2motion.gif` | [nolangz/pixel2motion](https://github.com/nolangz/pixel2motion) | MIT | [source](https://raw.githubusercontent.com/nolangz/pixel2motion/HEAD/docs/gifs/claude-horizon.gif) |
 | `obaid1dev__dea.jpg` | [obaid1dev/dea](https://github.com/obaid1dev/dea) | MIT | [source](https://raw.githubusercontent.com/obaid1dev/dea/HEAD/examples/lumen-demo/compare/side-by-side.png) |
 | `oil-oil__oil-ui.jpg` | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | MIT | [source](https://raw.githubusercontent.com/oil-oil/oil-ui/HEAD/assets/readme/proof-mona-lisa.webp) |
+| `OstvarH__unvibe.jpg` | [OstvarH/unvibe](https://github.com/OstvarH/unvibe) | MIT | [source](https://raw.githubusercontent.com/OstvarH/unvibe/HEAD/assets/before.png) |
 | `precious112__caret-desktop.gif` | [precious112/caret-desktop](https://github.com/precious112/caret-desktop) | Apache-2.0 | [source](https://raw.githubusercontent.com/precious112/caret-desktop/HEAD/assets/docs/edit-text.gif) |
 | `pycodebr__hedesign.jpg` | [pycodebr/hedesign](https://github.com/pycodebr/hedesign) | MIT | [source](https://raw.githubusercontent.com/pycodebr/hedesign/HEAD/docs/img/exemplo-resultados-light.webp) |
 | `RayVelez27__instalanding.ai.jpg` | [RayVelez27/instalanding.ai](https://github.com/RayVelez27/instalanding.ai) | MIT | [source](https://raw.githubusercontent.com/RayVelez27/instalanding.ai/HEAD/assets/preview.png) |

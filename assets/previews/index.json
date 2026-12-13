@@ -29,6 +29,16 @@
   "file": "KunalKumarkkr01__design-system-extractor.jpg",
   "still": "KunalKumarkkr01__design-system-extractor.jpg"
  },
+ "OstvarH/unvibe": {
+  "repo": "OstvarH/unvibe",
+  "url": "https://raw.githubusercontent.com/OstvarH/unvibe/HEAD/assets/before.png",
+  "alt": "A vibecoded dashboard: purple glow blobs, gradient headline, emoji everywhere, r",
+  "score": -2.55,
+  "type": "image/png",
+  "bytes": 486894,
+  "file": "OstvarH__unvibe.jpg",
+  "still": "OstvarH__unvibe.jpg"
+ },
  "RayVelez27/instalanding.ai": {
   "repo": "RayVelez27/instalanding.ai",
   "url": "https://raw.githubusercontent.com/RayVelez27/instalanding.ai/HEAD/assets/preview.png",
