@@ -219,6 +219,16 @@
   "file": "kimsh-1__deck-factory.gif",
   "still": "kimsh-1__deck-factory.jpg"
  },
+ "layoza/layoza": {
+  "repo": "layoza/layoza",
+  "url": "https://raw.githubusercontent.com/layoza/layoza/HEAD/docs/assets/video-preview.webp",
+  "alt": "Animated preview of the showcase video: Layoza next to Claude frontend-design, i",
+  "score": 1.7,
+  "type": "image/webp",
+  "bytes": 1723216,
+  "file": "layoza__layoza.jpg",
+  "still": "layoza__layoza.jpg"
+ },
  "makim-414/taster": {
   "repo": "makim-414/taster",
   "url": "https://raw.githubusercontent.com/makim-414/taster/HEAD/apps/web/public/compare/after-780.jpg",
