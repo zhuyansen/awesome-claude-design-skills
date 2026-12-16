@@ -219,6 +219,16 @@
   "file": "kimsh-1__deck-factory.gif",
   "still": "kimsh-1__deck-factory.jpg"
  },
+ "komako-workshop/awesome-tested-design-skills": {
+  "repo": "komako-workshop/awesome-tested-design-skills",
+  "url": "https://raw.githubusercontent.com/komako-workshop/awesome-tested-design-skills/HEAD/assets/before-after-showcase.png",
+  "alt": "Three real with/without comparisons from the test library: scroll motion, UI, an",
+  "score": 1.65,
+  "type": "image/png",
+  "bytes": 2473441,
+  "file": "komako-workshop__awesome-tested-design-skills.jpg",
+  "still": "komako-workshop__awesome-tested-design-skills.jpg"
+ },
  "layoza/layoza": {
   "repo": "layoza/layoza",
   "url": "https://raw.githubusercontent.com/layoza/layoza/HEAD/docs/assets/video-preview.webp",
