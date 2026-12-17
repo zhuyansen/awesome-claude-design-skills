@@ -19,6 +19,16 @@
   "file": "Eronred__designspec.jpg",
   "still": "Eronred__designspec.jpg"
  },
+ "HelpraDev/helpra-design": {
+  "repo": "HelpraDev/helpra-design",
+  "url": "https://raw.githubusercontent.com/HelpraDev/helpra-design/HEAD/docs/images/demo.gif",
+  "alt": "Drawing a mobile layout, sending the sketch to an agent, and reviewing the finis",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 1443135,
+  "file": "HelpraDev__helpra-design.gif",
+  "still": "HelpraDev__helpra-design.jpg"
+ },
  "KunalKumarkkr01/design-system-extractor": {
   "repo": "KunalKumarkkr01/design-system-extractor",
   "url": "https://raw.githubusercontent.com/KunalKumarkkr01/design-system-extractor/HEAD/banner.png",

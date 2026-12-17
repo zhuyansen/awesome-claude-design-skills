@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-给 **Claude Code、Codex 等编程 agent 用的开源设计 skill 和工具**:UI 与前端美化、设计系统、Figma 与设计工具 MCP、设计稿转代码、海报与品牌图。共 229 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+给 **Claude Code、Codex 等编程 agent 用的开源设计 skill 和工具**:UI 与前端美化、设计系统、Figma 与设计工具 MCP、设计稿转代码、海报与品牌图。共 231 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/ai-design/](https://agentskillshub.top/best/ai-design/)** · 每 8 小时刷新
 
@@ -28,8 +28,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><b>🎨 UI 与前端美化</b><br><sub>113 个仓库</sub><br><br><a href="https://github.com/superdesigndev/superdesign-prompts"><img src="assets/previews/superdesigndev__superdesign-prompts.jpg" width="260" alt="superdesigndev/superdesign-prompts"></a><br><sub>让 agent 生成的界面更有设计感的规则和风格。</sub><br><a href="#type-ui"><b>查看列表 →</b></a></td>
-<td align="center" valign="top" width="33%"><b>📐 设计系统</b><br><sub>61 个仓库</sub><br><br><a href="https://github.com/sergiobanhos/generate-icons"><img src="assets/previews/sergiobanhos__generate-icons.jpg" width="260" alt="sergiobanhos/generate-icons"></a><br><sub>agent 遵循的设计令牌、主题和组件规范。</sub><br><a href="#type-system"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🎨 UI 与前端美化</b><br><sub>114 个仓库</sub><br><br><a href="https://github.com/superdesigndev/superdesign-prompts"><img src="assets/previews/superdesigndev__superdesign-prompts.jpg" width="260" alt="superdesigndev/superdesign-prompts"></a><br><sub>让 agent 生成的界面更有设计感的规则和风格。</sub><br><a href="#type-ui"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>📐 设计系统</b><br><sub>62 个仓库</sub><br><br><a href="https://github.com/sergiobanhos/generate-icons"><img src="assets/previews/sergiobanhos__generate-icons.jpg" width="260" alt="sergiobanhos/generate-icons"></a><br><sub>agent 遵循的设计令牌、主题和组件规范。</sub><br><a href="#type-system"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🔌 Figma 与设计工具</b><br><sub>17 个仓库</sub><br><br><sub>让 agent 操作 Figma、Penpot、Canva 等设计工具。</sub><br><a href="#type-tool_mcp"><b>查看列表 →</b></a></td>
 </tr>
 <tr>
@@ -42,8 +42,8 @@
 ## 目录
 
 - [🧪 端到端实测](#tested)
-- [🎨 UI 与前端美化](#type-ui) (113)
-- [📐 设计系统](#type-system) (61)
+- [🎨 UI 与前端美化](#type-ui) (114)
+- [📐 设计系统](#type-system) (62)
 - [🔌 Figma 与设计工具](#type-tool_mcp) (17)
 - [🧱 设计稿转代码](#type-to_code) (13)
 - [🖼 海报与品牌](#type-graphics) (19)
@@ -97,13 +97,13 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 164.5k | 提供设计智能、用于跨平台构建专业 UI/UX 的 AI skill | [SAFE](https://agentskillshub.top/skill/nextlevelbuilder/ui-ux-pro-max-skill/) |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 129.9k | Taste-Skill：让 AI 具备审美，避免生成无聊、千篇一律的内容 | [SAFE](https://agentskillshub.top/skill/Leonxlnx/taste-skill/) |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 70.8k | 适用于 Claude Code、Cursor 和 Codex 的反 AI 垃圾设计 skill。 | [SAFE](https://agentskillshub.top/skill/Nutlope/hallmark/) |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 66.0k | 设计师和工程师技能 | [SAFE](https://agentskillshub.top/skill/emilkowalski/skills/) |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32.4k | Huashu Design：Claude Code 的 HTML 原生设计 skill，支持原型、幻灯片、动画、5维评审和 MP4 导出 | [SAFE](https://agentskillshub.top/skill/alchaincyf/huashu-design/) |
-| [MengTo/Skills](https://github.com/MengTo/Skills) | 10.6k | 面向使用 Codex、Claude、Cursor 等 AI coding agents 的设计师和开发者的 agent skills | [SAFE](https://agentskillshub.top/skill/MengTo/Skills/) |
-| [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 8.5k | 基于 Apple HIG 的跨平台 UI/UX 设计审查工具，支持 Flutter、Tauri、Electron、React Native，兼容 Claude… | [SAFE](https://agentskillshub.top/skill/dickwu/apple-design-skill/) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 164.8k | 提供设计智能、用于跨平台构建专业 UI/UX 的 AI skill | [SAFE](https://agentskillshub.top/skill/nextlevelbuilder/ui-ux-pro-max-skill/) |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 130.2k | Taste-Skill：让 AI 具备审美，避免生成无聊、千篇一律的内容 | [SAFE](https://agentskillshub.top/skill/Leonxlnx/taste-skill/) |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 71.0k | 适用于 Claude Code、Cursor 和 Codex 的反 AI 垃圾设计 skill。 | [SAFE](https://agentskillshub.top/skill/Nutlope/hallmark/) |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 66.2k | 设计师和工程师技能 | [SAFE](https://agentskillshub.top/skill/emilkowalski/skills/) |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32.5k | Huashu Design：Claude Code 的 HTML 原生设计 skill，支持原型、幻灯片、动画、5维评审和 MP4 导出 | [SAFE](https://agentskillshub.top/skill/alchaincyf/huashu-design/) |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | 10.8k | 面向使用 Codex、Claude、Cursor 等 AI coding agents 的设计师和开发者的 agent skills | [SAFE](https://agentskillshub.top/skill/MengTo/Skills/) |
+| [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 8.6k | 基于 Apple HIG 的跨平台 UI/UX 设计审查工具，支持 Flutter、Tauri、Electron、React Native，兼容 Claude… | [SAFE](https://agentskillshub.top/skill/dickwu/apple-design-skill/) |
 | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | 6.5k | 用于构建沉浸式滚动驱动网站的 agent skill，支持 Codex、Claude Code 等编码 agents，也可作为 Claude Code 插件使… | [SAFE](https://agentskillshub.top/skill/nateherkai/scroll-craft/) |
 | [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) | 6.2k | 构建者，而不只是研究者。将高收入应用模式转为原生品质移动界面的 agent skill。 | [SAFE](https://agentskillshub.top/skill/Appllama/appllama-skills/) |
 | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | 4.7k | 探索不同方向，并排比较，再根据真实截图优化 AI UI 设计。 | [SAFE](https://agentskillshub.top/skill/oil-oil/oil-ui/) |
@@ -115,38 +115,38 @@
 | [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) | 1.2k | 面向 Claude Code、Cursor 和 coding agent 的设计 skill。将 AI 界面转为可发布前端。安装：npx skills add… | [SAFE](https://agentskillshub.top/skill/superdesigndev/superdesign-skill/) |
 | [bitjaru/styleseed](https://github.com/bitjaru/styleseed) | 1.1k | Claude Code、Codex 和 Cursor 的开源设计方法引擎，含 23 个 agent skill，支持固定设计判断、多种语法、语义调色板、参考编… | [SAFE](https://agentskillshub.top/skill/bitjaru/styleseed/) |
 | [AThevon/genjutsu](https://github.com/AThevon/genjutsu) | 1.0k | Claude Code、claude.ai、Cowork 的创意编程 skill，涵盖动效、微交互和设计系统；编码前确认交互方案，反对 AI 套路。 | [SAFE](https://agentskillshub.top/skill/AThevon/genjutsu/) |
-| [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | 940 | Claude Code skill 以电影制作方式指导网站，涵盖提交清单、生成资源、构建和每次发布前执行的 anti-slop linter。 | [SAFE](https://agentskillshub.top/skill/agiwhitelist/auteur/) |
-| [carmahhawwari/ui-design-brain](https://github.com/carmahhawwari/ui-design-brain) | 921 | Cursor skill 为 AI agent 提供 60+ 界面组件的实践、布局模式和设计系统规范，避免生成通用 UI。 | [SAFE](https://agentskillshub.top/skill/carmahhawwari/ui-design-brain/) |
-| [xiaopu-ai/web-design](https://github.com/xiaopu-ai/web-design) | 844 | 用于设计美观一致网页的 Claude Code skill——先写规范，再写代码。 | [SAFE](https://agentskillshub.top/skill/xiaopu-ai/web-design/) |
-| [ItsssssJack/power-design](https://github.com/ItsssssJack/power-design) | 842 | Claude 幻灯片 skill，包含 20 条品牌 DNA 设计原则。 | [SAFE](https://agentskillshub.top/skill/ItsssssJack/power-design/) |
-| [mocasus/unprompted](https://github.com/mocasus/unprompted) | 733 | 面向AI编程agent的艺术指导网页设计引擎与防粗劣过滤：6种WCAG原型、Tailwind v4/shadcn导出、25规则CLI校验修复、5工具MCP服务 | [SAFE](https://agentskillshub.top/skill/mocasus/unprompted/) |
-| [ceorkm/mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | 728 | Claude Code 的专业移动应用 UI/UX 设计 skill | [SAFE](https://agentskillshub.top/skill/ceorkm/mobile-app-ui-design/) |
-| [joeseesun/qiaomu-design](https://github.com/joeseesun/qiaomu-design) | 706 | Claude Code设计顾问：反通用UI、风格试衣间、58个真实网站设计系统库 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-design/) |
+| [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | 941 | Claude Code skill 以电影制作方式指导网站，涵盖提交清单、生成资源、构建和每次发布前执行的 anti-slop linter。 | [SAFE](https://agentskillshub.top/skill/agiwhitelist/auteur/) |
+| [carmahhawwari/ui-design-brain](https://github.com/carmahhawwari/ui-design-brain) | 920 | Cursor skill 为 AI agent 提供 60+ 界面组件的实践、布局模式和设计系统规范，避免生成通用 UI。 | [SAFE](https://agentskillshub.top/skill/carmahhawwari/ui-design-brain/) |
+| [xiaopu-ai/web-design](https://github.com/xiaopu-ai/web-design) | 846 | 用于设计美观一致网页的 Claude Code skill——先写规范，再写代码。 | [SAFE](https://agentskillshub.top/skill/xiaopu-ai/web-design/) |
+| [ItsssssJack/power-design](https://github.com/ItsssssJack/power-design) | 843 | Claude 幻灯片 skill，包含 20 条品牌 DNA 设计原则。 | [SAFE](https://agentskillshub.top/skill/ItsssssJack/power-design/) |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) | 734 | 面向AI编程agent的艺术指导网页设计引擎与防粗劣过滤：6种WCAG原型、Tailwind v4/shadcn导出、25规则CLI校验修复、5工具MCP服务 | [SAFE](https://agentskillshub.top/skill/mocasus/unprompted/) |
+| [ceorkm/mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | 731 | Claude Code 的专业移动应用 UI/UX 设计 skill | [SAFE](https://agentskillshub.top/skill/ceorkm/mobile-app-ui-design/) |
+| [joeseesun/qiaomu-design](https://github.com/joeseesun/qiaomu-design) | 705 | Claude Code设计顾问：反通用UI、风格试衣间、58个真实网站设计系统库 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-design/) |
 | [pulkitxm/claude-directory](https://github.com/pulkitxm/claude-directory) | 703 | 450+ open source UI experiments built with AI: hero sections, shaders, 3D components and landing pages, with documented asset provenance and scoped l… | [SAFE](https://agentskillshub.top/skill/pulkitxm/claude-directory/) |
-| [codeswithroh/tastemaker](https://github.com/codeswithroh/tastemaker) | 662 | Claude Code skill，基于真实参考图和开发者持久化审美档案生成 UI，避免通用 AI 默认风格。 | [SAFE](https://agentskillshub.top/skill/codeswithroh/tastemaker/) |
+| [codeswithroh/tastemaker](https://github.com/codeswithroh/tastemaker) | 665 | Claude Code skill，基于真实参考图和开发者持久化审美档案生成 UI，避免通用 AI 默认风格。 | [SAFE](https://agentskillshub.top/skill/codeswithroh/tastemaker/) |
 | [julianoczkowski/designer-skills](https://github.com/julianoczkowski/designer-skills) | 627 | 面向使用 AI 编程工具进行原型设计和构建的设计师的 agent skill 集合，编码设计流程，让 AI 遵循结构化路径而非随机输出。 | [SAFE](https://agentskillshub.top/skill/julianoczkowski/designer-skills/) |
-| [senlindesign/taste-skill](https://github.com/senlindesign/taste-skill) | 579 | Claude Code skill——逆向拆解任意网站的设计风格：具体设计令牌与明确取舍（解释 WHY，而非只说 WHAT） | [SAFE](https://agentskillshub.top/skill/senlindesign/taste-skill/) |
-| [educlopez/ui-craft](https://github.com/educlopez/ui-craft) | 525 | 面向 AI 编程 agent 的设计工程系统——以精工级质量交付 UI。安装为 agent skill。 | [SAFE](https://agentskillshub.top/skill/educlopez/ui-craft/) |
+| [senlindesign/taste-skill](https://github.com/senlindesign/taste-skill) | 581 | Claude Code skill——逆向拆解任意网站的设计风格：具体设计令牌与明确取舍（解释 WHY，而非只说 WHAT） | [SAFE](https://agentskillshub.top/skill/senlindesign/taste-skill/) |
+| [educlopez/ui-craft](https://github.com/educlopez/ui-craft) | 527 | 面向 AI 编程 agent 的设计工程系统——以精工级质量交付 UI。安装为 agent skill。 | [SAFE](https://agentskillshub.top/skill/educlopez/ui-craft/) |
 | [geekjourneyx/claude-design-card](https://github.com/geekjourneyx/claude-design-card) | 480 | 用于生成 14 种格式设计卡片的 Claude Code skill，涵盖平台封面、社交分享卡和编辑排版，遵循 Anthropic | [SAFE](https://agentskillshub.top/skill/geekjourneyx/claude-design-card/) |
 | [tenfoldmarc/website-builder-setup](https://github.com/tenfoldmarc/website-builder-setup) | 424 | 用 Claude Code 无需编程构建动画网站：一次安装包含 UI/UX Pro Max、Framer Motion 和 21st.dev。 | [SAFE](https://agentskillshub.top/skill/tenfoldmarc/website-builder-setup/) |
 | [vmc-inner-circle/k-style-ui-ux](https://github.com/vmc-inner-circle/k-style-ui-ux) | 424 | 用一页 PRD 在约15分钟生成韩国应用风格移动端界面草稿的 Claude Code·Codex 插件 | [SAFE](https://agentskillshub.top/skill/vmc-inner-circle/k-style-ui-ux/) |
-| [referodesign/refero_skill](https://github.com/referodesign/refero_skill) | 396 | 面向 AI agents 的研究优先设计 skill，通过 Refero MCP 获取真实应用界面和流程。 | [SAFE](https://agentskillshub.top/skill/referodesign/refero_skill/) |
+| [referodesign/refero_skill](https://github.com/referodesign/refero_skill) | 398 | 面向 AI agents 的研究优先设计 skill，通过 Refero MCP 获取真实应用界面和流程。 | [SAFE](https://agentskillshub.top/skill/referodesign/refero_skill/) |
 | [Adityaraj0421/naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | 360 | 适用于 Claude Code、Cursor、Windsurf、Gemini CLI 和 Copilot 的虚拟设计团队，含26种角色、62个命令和设计知识。 | [SAFE](https://agentskillshub.top/skill/Adityaraj0421/naksha-studio/) |
-| [epoko77-ai/design-diversity](https://github.com/epoko77-ai/design-diversity) | 335 | 解决AI同质化的100套设计：60 .pptx+30网页+10HTML演示，含Claude Code design-pick skill，基于Opus 5.5 | [SAFE](https://agentskillshub.top/skill/epoko77-ai/design-diversity/) |
+| [epoko77-ai/design-diversity](https://github.com/epoko77-ai/design-diversity) | 339 | 解决AI同质化的100套设计：60 .pptx+30网页+10HTML演示，含Claude Code design-pick skill，基于Opus 5.5 | [SAFE](https://agentskillshub.top/skill/epoko77-ai/design-diversity/) |
 | [hylarucoder/benchmark-skill-ui-ux-pro-max](https://github.com/hylarucoder/benchmark-skill-ui-ux-pro-max) | 327 | 使用 Claude Code SDK 和 GLM 4.7，通过 ui-ux-pro-max Skill 自动生成100个落地页的基准测试项目 | [SAFE](https://agentskillshub.top/skill/hylarucoder/benchmark-skill-ui-ux-pro-max/) |
 | [enmerasoftware/ai-design-check](https://github.com/enmerasoftware/ai-design-check) | 297 | AI 编码代理界面的设计规则和零依赖检查器，支持英语和土耳其语。 | [SAFE](https://agentskillshub.top/skill/enmerasoftware/ai-design-check/) |
-| [dembrandt/dembrandt-skills](https://github.com/dembrandt/dembrandt-skills) | 263 | 高级 UX 与设计系统知识，让 AI agent 自动应用。 | [SAFE](https://agentskillshub.top/skill/dembrandt/dembrandt-skills/) |
+| [dembrandt/dembrandt-skills](https://github.com/dembrandt/dembrandt-skills) | 264 | 高级 UX 与设计系统知识，让 AI agent 自动应用。 | [SAFE](https://agentskillshub.top/skill/dembrandt/dembrandt-skills/) |
+| [Ilm-Alan/frontend-design](https://github.com/Ilm-Alan/frontend-design) | 237 | 适用于 Claude Code、Codex 和 Gemini CLI 的前端设计 skill。八种美学锚点，分别对应特定 CSS token。每次需求选一种。 | [SAFE](https://agentskillshub.top/skill/Ilm-Alan/frontend-design/) |
 | [axiaoge2/Apple-Hig-Designer](https://github.com/axiaoge2/Apple-Hig-Designer) | 236 | 遵循 Apple Human Interface Guidelines 设计专业界面的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/axiaoge2/Apple-Hig-Designer/) |
-| [Ilm-Alan/frontend-design](https://github.com/Ilm-Alan/frontend-design) | 233 | 适用于 Claude Code、Codex 和 Gemini CLI 的前端设计 skill。八种美学锚点，分别对应特定 CSS token。每次需求选一种。 | [SAFE](https://agentskillshub.top/skill/Ilm-Alan/frontend-design/) |
 | [jiji262/claude-design-skill](https://github.com/jiji262/claude-design-skill) | 233 | 可移植的 Claude skill，将 Claude 变成 HTML 产物设计专家，支持演示文稿、落地页、原型、动画和海报。改编自 Claude.ai 内部设… | [SAFE](https://agentskillshub.top/skill/jiji262/claude-design-skill/) |
-| [Nutlope/variate](https://github.com/Nutlope/variate) | 226 | 生成组件四种设计变体的紧凑型设计 skill，适用于 Claude Code、Codex CLI 和 opencode。 | [SAFE](https://agentskillshub.top/skill/Nutlope/variate/) |
-| [touchine-ojo/OJO-Design-Skills](https://github.com/touchine-ojo/OJO-Design-Skills) | 226 | 适用于 Codex、Claude Code、ZCode 等 AI coding agent 的可复用 UI/UX 设计 skill | [SAFE](https://agentskillshub.top/skill/touchine-ojo/OJO-Design-Skills/) |
-| [Wholiver/swiftui-design-skill](https://github.com/Wholiver/swiftui-design-skill) | 224 | SwiftUI 前端设计 skill：6条规范、设计咨询、品牌资产指南和五维评审，支持 Claude Code、Cursor、Codex、OpenCode 等… | [SAFE](https://agentskillshub.top/skill/Wholiver/swiftui-design-skill/) |
+| [touchine-ojo/OJO-Design-Skills](https://github.com/touchine-ojo/OJO-Design-Skills) | 228 | 适用于 Codex、Claude Code、ZCode 等 AI coding agent 的可复用 UI/UX 设计 skill | [SAFE](https://agentskillshub.top/skill/touchine-ojo/OJO-Design-Skills/) |
+| [Nutlope/variate](https://github.com/Nutlope/variate) | 227 | 生成组件四种设计变体的紧凑型设计 skill，适用于 Claude Code、Codex CLI 和 opencode。 | [SAFE](https://agentskillshub.top/skill/Nutlope/variate/) |
+| [Wholiver/swiftui-design-skill](https://github.com/Wholiver/swiftui-design-skill) | 225 | SwiftUI 前端设计 skill：6条规范、设计咨询、品牌资产指南和五维评审，支持 Claude Code、Cursor、Codex、OpenCode 等… | [SAFE](https://agentskillshub.top/skill/Wholiver/swiftui-design-skill/) |
 | [ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public](https://github.com/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public) | 220 | An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms | [SAFE](https://agentskillshub.top/skill/ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public/) |
 | [3x-haust/oh-my-design](https://github.com/3x-haust/oh-my-design) | 218 | 为 Codex、Claude Code 和兼容 Pi 的 agent 设计认知循环：构框、发散、观察、重构 | [SAFE](https://agentskillshub.top/skill/3x-haust/oh-my-design/) |
 | [yzfly/awesome-design-html](https://github.com/yzfly/awesome-design-html) | 215 | 115个品牌主题HTML设计，作为Claude Code skill（93网页+22个iOS，含20个中国展示）。一行安装，再说：“Linear风页面”“飞书… | [SAFE](https://agentskillshub.top/skill/yzfly/awesome-design-html/) |
-| [originaleric/dig-ui-skill](https://github.com/originaleric/dig-ui-skill) | 212 | Dig 构建的供 agent 使用的 prompt-as-code 设计系统，适用于 Codex、Cursor 和 Claude Code，含目录、布局、区块… | [SAFE](https://agentskillshub.top/skill/originaleric/dig-ui-skill/) |
-| [albertirgi/replica](https://github.com/albertirgi/replica) | 177 | 根据参考重建 UI 并评分验证。Claude Code 等 coding agents 的 Agent Skill：捕获网站、截图或录屏，按布局、样式、像素和… | [SAFE](https://agentskillshub.top/skill/albertirgi/replica/) |
+| [originaleric/dig-ui-skill](https://github.com/originaleric/dig-ui-skill) | 211 | Dig 构建的供 agent 使用的 prompt-as-code 设计系统，适用于 Codex、Cursor 和 Claude Code，含目录、布局、区块… | [SAFE](https://agentskillshub.top/skill/originaleric/dig-ui-skill/) |
+| [albertirgi/replica](https://github.com/albertirgi/replica) | 180 | 根据参考重建 UI 并评分验证。Claude Code 等 coding agents 的 Agent Skill：捕获网站、截图或录屏，按布局、样式、像素和… | [SAFE](https://agentskillshub.top/skill/albertirgi/replica/) |
 | [zeke/swiss-design-skill](https://github.com/zeke/swiss-design-skill) | 169 | 面向 AI agent 的瑞士国际主义风格设计系统 skill | [SAFE](https://agentskillshub.top/skill/zeke/swiss-design-skill/) |
 | [robonuggets/design-system](https://github.com/robonuggets/design-system) | 159 | 提供品牌参考，生成完整设计系统页面和一页 A4 品牌手册 PDF。 | [SAFE](https://agentskillshub.top/skill/robonuggets/design-system/) |
 | [TheGoat395/Codex-Skills](https://github.com/TheGoat395/Codex-Skills) | 141 | Codex 优先的 Agent Skills 库，涵盖前端、网站、动效、无障碍、QA 和交付流程。 | [SAFE](https://agentskillshub.top/skill/TheGoat395/Codex-Skills/) |
@@ -155,44 +155,45 @@
 | [MickeyAlton33/web-designer-plugin](https://github.com/MickeyAlton33/web-designer-plugin) | 123 | 网页设计 skill，适用于 Claude Code。来自 38 个网站的 48 种模式，避免生成通用 AI 前端。 | [SAFE](https://agentskillshub.top/skill/MickeyAlton33/web-designer-plugin/) |
 | [TidyFactor/Styler](https://github.com/TidyFactor/Styler) | 123 | Production-Stage Visual Design & In-Codebase UI Engineering Suite | [SAFE](https://agentskillshub.top/skill/TidyFactor/Styler/) |
 | [cth9191/taste-vault](https://github.com/cth9191/taste-vault) | 123 | 本地设计风格图库：输入截图，输出设计词汇和可粘贴的 Claude Code 简报。网页设计三步流程第 1 步。 | [SAFE](https://agentskillshub.top/skill/cth9191/taste-vault/) |
-| [Laith0003/ux-skill](https://github.com/Laith0003/ux-skill) | 121 | Claude Code、Cursor、Windsurf 设计引擎：确定性反 AI-slop 检查器（152 条规则）；离线运行，不调用 LLM，MIT。 | [SAFE](https://agentskillshub.top/skill/Laith0003/ux-skill/) |
+| [Laith0003/ux-skill](https://github.com/Laith0003/ux-skill) | 122 | Claude Code、Cursor、Windsurf 设计引擎：确定性反 AI-slop 检查器（152 条规则）；离线运行，不调用 LLM，MIT。 | [SAFE](https://agentskillshub.top/skill/Laith0003/ux-skill/) |
 | [awesome-skills/mobile-app-design](https://github.com/awesome-skills/mobile-app-design) | 120 | Claude Code 移动应用 UI/UX 设计 skill：iOS、Android、无障碍和 React Native 最佳实践 | [SAFE](https://agentskillshub.top/skill/awesome-skills/mobile-app-design/) |
+| [h3nryprod01/design-taste](https://github.com/h3nryprod01/design-taste) | 120 | Claude Code / Cowork 的前端设计规范，涵盖字体、配色、动效、组件与反套路。 | [SAFE](https://agentskillshub.top/skill/h3nryprod01/design-taste/) |
 | [ohmiler/gridgeist](https://github.com/ohmiler/gridgeist) | 120 | Gridgeist 将产品意图转化为严谨的视觉系统，避免千篇一律的 AI SaaS 风格。 | [SAFE](https://agentskillshub.top/skill/ohmiler/gridgeist/) |
-| [h3nryprod01/design-taste](https://github.com/h3nryprod01/design-taste) | 119 | Claude Code / Cowork 的前端设计规范，涵盖字体、配色、动效、组件与反套路。 | [SAFE](https://agentskillshub.top/skill/h3nryprod01/design-taste/) |
 | [saifyxpro/ui-ux-design-pro-skill](https://github.com/saifyxpro/ui-ux-design-pro-skill) | 118 | AI配对、150+推理规则、CLI、18个平台模板；支持Claude、Cursor等；107种风格、127套配色、107种字体 | [SAFE](https://agentskillshub.top/skill/saifyxpro/ui-ux-design-pro-skill/) |
 | [SpaceZephyr/brand-design-md](https://github.com/SpaceZephyr/brand-design-md) | 117 | 为 AI agent 按需提供62个品牌设计语言的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/SpaceZephyr/brand-design-md/) |
-| [ihlamury/design-skills](https://github.com/ihlamury/design-skills) | 111 | 从设计系统提取的 UI 约束，用于配合 AI agent 构建像素级界面。 | [SAFE](https://agentskillshub.top/skill/ihlamury/design-skills/) |
+| [ihlamury/design-skills](https://github.com/ihlamury/design-skills) | 112 | 从设计系统提取的 UI 约束，用于配合 AI agent 构建像素级界面。 | [SAFE](https://agentskillshub.top/skill/ihlamury/design-skills/) |
 | [szilu/ux-designer-skill](https://github.com/szilu/ux-designer-skill) | 110 | 基于现代最佳实践（2026）的 UX/UI 设计指导 Claude Code skill | [SAFE](https://agentskillshub.top/skill/szilu/ux-designer-skill/) |
+| [superdesigndev/superdesign-prompts](https://github.com/superdesigndev/superdesign-prompts) | 108 | 128 个按使用量排序、经视觉筛选的 UI 设计提示词，含完整设计规范和实时预览，帮助 AI coding agent 避免生成千篇一律的界面，来自 supe… | [SAFE](https://agentskillshub.top/skill/superdesigndev/superdesign-prompts/) |
 | [yizhiyanhua-ai/fireworks-design](https://github.com/yizhiyanhua-ai/fireworks-design) | 108 | Claude Code 工作流：复现 ClaudeDesign，支持并行设计探索、面板评审、综合与对抗式优化，生成单个前端页面；双语 README | [SAFE](https://agentskillshub.top/skill/yizhiyanhua-ai/fireworks-design/) |
 | [MaxHan7/frontend-ui-standards-skill](https://github.com/MaxHan7/frontend-ui-standards-skill) | 105 | 设计系统优先的前端 UI 实现 Codex skill | [SAFE](https://agentskillshub.top/skill/MaxHan7/frontend-ui-standards-skill/) |
-| [superdesigndev/superdesign-prompts](https://github.com/superdesigndev/superdesign-prompts) | 105 | 128 个按使用量排序、经视觉筛选的 UI 设计提示词，含完整设计规范和实时预览，帮助 AI coding agent 避免生成千篇一律的界面，来自 supe… | [SAFE](https://agentskillshub.top/skill/superdesigndev/superdesign-prompts/) |
-| [haider-nawaz/liquid-glass-skill](https://github.com/haider-nawaz/liquid-glass-skill) | 102 | 用于使用 SwiftUI Liquid Glass 设计系统构建和迁移 Apple 平台应用的 Claude Code skill（iOS 26+、macOS… | [SAFE](https://agentskillshub.top/skill/haider-nawaz/liquid-glass-skill/) |
+| [haider-nawaz/liquid-glass-skill](https://github.com/haider-nawaz/liquid-glass-skill) | 104 | 用于使用 SwiftUI Liquid Glass 设计系统构建和迁移 Apple 平台应用的 Claude Code skill（iOS 26+、macOS… | [SAFE](https://agentskillshub.top/skill/haider-nawaz/liquid-glass-skill/) |
+| [CaesiumY/ko-design-md](https://github.com/CaesiumY/ko-design-md) | 94 | 한국 브랜드의 디자인 언어를 출처가 달린 DESIGN.md 한 장으로 정리한 오픈 카탈로그 — Open catalog of Korean brands' design languages, one cited DESIGN.md per brand. | [SAFE](https://agentskillshub.top/skill/CaesiumY/ko-design-md/) |
 | [PyModel/niblet-skill-mcp](https://github.com/PyModel/niblet-skill-mcp) | 94 | 基于真实产品界面的 MCP server 和 design skill，用于编码 agent 的 UI 工作。两种工具，可通过 npx 安装。 | [SAFE](https://agentskillshub.top/skill/PyModel/niblet-skill-mcp/) |
-| [CaesiumY/ko-design-md](https://github.com/CaesiumY/ko-design-md) | 93 | 한국 브랜드의 디자인 언어를 출처가 달린 DESIGN.md 한 장으로 정리한 오픈 카탈로그 — Open catalog of Korean brands' design languages, one cited DESIGN.md per brand. | [SAFE](https://agentskillshub.top/skill/CaesiumY/ko-design-md/) |
 | [pedrojaques99/visant-skills-public](https://github.com/pedrojaques99/visant-skills-public) | 92 | Visant 的 Claude Code skills：反低质 UI 审计、动效、前端、文案，含可执行检测器。 | [SAFE](https://agentskillshub.top/skill/pedrojaques99/visant-skills-public/) |
-| [avivgerz-hue/unslop](https://github.com/avivgerz-hue/unslop) | 90 | 减少氛围编程应用AI味：72规则UI检查器、WCAG+APCA对比度引擎、10套设计预设，提供React/Next.js/Tailwind的CLI与MCP服务。 | [SAFE](https://agentskillshub.top/skill/avivgerz-hue/unslop/) |
+| [avivgerz-hue/unslop](https://github.com/avivgerz-hue/unslop) | 91 | 减少氛围编程应用AI味：72规则UI检查器、WCAG+APCA对比度引擎、10套设计预设，提供React/Next.js/Tailwind的CLI与MCP服务。 | [SAFE](https://agentskillshub.top/skill/avivgerz-hue/unslop/) |
 | [kimsh-1/deck-factory](https://github.com/kimsh-1/deck-factory) | 88 | 一行意图 → 一份演示级深色编辑风 HTML 演示文稿。Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/kimsh-1/deck-factory/) |
 | [Songzhi-lab/chinese-font-selector](https://github.com/Songzhi-lab/chinese-font-selector) | 86 | 中文字体选择 agent skill：可商用 CJK 字体库、场景选字矩阵、CJK-Latin 搭配规则，支持 Claude Code、Cursor、Kimi… | [SAFE](https://agentskillshub.top/skill/Songzhi-lab/chinese-font-selector/) |
 | [QingYunA/agent-html](https://github.com/QingYunA/agent-html) | 74 | 零依赖、单文件 HTML 设计系统与 agent skill，受 shadcn/ui 启发。完全离线、无需 npm，提供 6 种布局原型和 LLM 原子工具集。 | [SAFE](https://agentskillshub.top/skill/QingYunA/agent-html/) |
+| [AgriciDaniel/gogh](https://github.com/AgriciDaniel/gogh) | 72 | Gogh 是带来源引用的 Obsidian 工作中枢，将六种前端设计 skill 整合为一套供 AI coding agents 使用的技术栈。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/gogh/) |
 | [SandroHub013/awwwards-skill](https://github.com/SandroHub013/awwwards-skill) | 72 | Awwwards是评分体系，不是风格；Claude Code skill将设计40/易用30/创意20/内容10编为8阶段构建法，含18个参考、模板和可运行的… | [SAFE](https://agentskillshub.top/skill/SandroHub013/awwwards-skill/) |
-| [AgriciDaniel/gogh](https://github.com/AgriciDaniel/gogh) | 71 | Gogh 是带来源引用的 Obsidian 工作中枢，将六种前端设计 skill 整合为一套供 AI coding agents 使用的技术栈。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/gogh/) |
 | [phazurlabs/sumi](https://github.com/phazurlabs/sumi) | 66 | Sumi——Claude Code 的 UX/UI 设计知识库：43 个 skill、168 份参考、37 个命令，反低质设计并提供可审计引用链。使用 /su… | [SAFE](https://agentskillshub.top/skill/phazurlabs/sumi/) |
-| [stevembarclay/pencilplaybook](https://github.com/stevembarclay/pencilplaybook) | 64 | PencilPlaybook 是 Pencil.dev + Claude Code 的 UI Taste-Skill，结合感知心理学与资深设计约束，减少雷同… | [SAFE](https://agentskillshub.top/skill/stevembarclay/pencilplaybook/) |
+| [stevembarclay/pencilplaybook](https://github.com/stevembarclay/pencilplaybook) | 65 | PencilPlaybook 是 Pencil.dev + Claude Code 的 UI Taste-Skill，结合感知心理学与资深设计约束，减少雷同… | [SAFE](https://agentskillshub.top/skill/stevembarclay/pencilplaybook/) |
+| [matheusmongarde/chicote](https://github.com/matheusmongarde/chicote) | 63 | AI agent skill，创建销售网站：讲故事、算指标、建页面并在360px弱4G手机测至100分，支持Claude Code、Codex和Cursor。 | [SAFE](https://agentskillshub.top/skill/matheusmongarde/chicote/) |
 | [frhscopex/design-skill-os](https://github.com/frhscopex/design-skill-os) | 59 | 面向 AI agent 的设计知识层，综合 10 多本设计书籍，生成明确意图的 UI/UX，避免套路。 | [SAFE](https://agentskillshub.top/skill/frhscopex/design-skill-os/) |
 | [iamzifei/james-design](https://github.com/iamzifei/james-design) | 40 | 面向 Claude Code 的 UI 设计 skill：创建高保真 HTML 设计、原型、幻灯片和动画 | [SAFE](https://agentskillshub.top/skill/iamzifei/james-design/) |
 | [jakob-meyer/unaverage](https://github.com/jakob-meyer/unaverage) | 40 | Claude、Claude Code、Codex 设计 skill：网站、UI、演示稿、社媒、广告、品牌；先了解背景，展示排序样稿，再衡量并审查成果。 | [SAFE](https://agentskillshub.top/skill/jakob-meyer/unaverage/) |
 | [nghiahsgs/skills-slides](https://github.com/nghiahsgs/skills-slides) | 38 | 5万多个独特 HTML 演示设计。零依赖。拒绝 AI 垃圾风。Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/nghiahsgs/skills-slides/) |
 | [regutierrez/ui-ux-skill](https://github.com/regutierrez/ui-ux-skill) | 33 | UI-UX skill，基于 ui-ux-pro-max-skill 分支，用 Python 重写 | [CAUTION](https://agentskillshub.top/skill/regutierrez/ui-ux-skill/) |
-| [sva-admin/sv-academy-prom-design](https://github.com/sva-admin/sv-academy-prom-design) | 29 | Claude Code、Cowork 和 Cursor 的设计风格。Prom 是泰语“准备好”的意思。免费学习：loop.sv-academy.org | [SAFE](https://agentskillshub.top/skill/sva-admin/sv-academy-prom-design/) |
+| [sva-admin/sv-academy-prom-design](https://github.com/sva-admin/sv-academy-prom-design) | 30 | Claude Code、Cowork 和 Cursor 的设计风格。Prom 是泰语“准备好”的意思。免费学习：loop.sv-academy.org | [SAFE](https://agentskillshub.top/skill/sva-admin/sv-academy-prom-design/) |
 | [diegomarino/tui-design](https://github.com/diegomarino/tui-design) | 28 | 用于设计、模拟、构建和审计终端 UI 的 agent skill | [SAFE](https://agentskillshub.top/skill/diegomarino/tui-design/) |
-| [Nyx-abu/awwwards-ui-skill](https://github.com/Nyx-abu/awwwards-ui-skill) | 24 | 提升 AI 生成 UI 设计质量的 skill，教 Claude Code、Codex、Antigravity 构建涵盖动效、排版、色彩和 WCAG AA 的… | [SAFE](https://agentskillshub.top/skill/Nyx-abu/awwwards-ui-skill/) |
+| [Nyx-abu/awwwards-ui-skill](https://github.com/Nyx-abu/awwwards-ui-skill) | 25 | 提升 AI 生成 UI 设计质量的 skill，教 Claude Code、Codex、Antigravity 构建涵盖动效、排版、色彩和 WCAG AA 的… | [SAFE](https://agentskillshub.top/skill/Nyx-abu/awwwards-ui-skill/) |
 | [senlindesign/proof](https://github.com/senlindesign/proof) | 23 | Proof：Claude Code & Codex 的产品设计 skill，基于400+个真实产品页面，含8种页面类型、10个区块和4种风格，支持浅色与深色。 | [SAFE](https://agentskillshub.top/skill/senlindesign/proof/) |
 | [jmlweb/storybook-vrhythm](https://github.com/jmlweb/storybook-vrhythm) | 22 | 供 coding agents 运行的 Storybook 基准网格：精确像素差审计与可视化叠加层 | [SAFE](https://agentskillshub.top/skill/jmlweb/storybook-vrhythm/) |
-| [komako-workshop/awesome-tested-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills) | 20 | 适用于Claude Code、Cursor和Codex的807+开源UI、前端、动效、3D与视频AI设计Skills，经对比测试，每日更新视频预览并剔除无效项。 | [*待评级*](https://agentskillshub.top/skill/komako-workshop/awesome-tested-design-skills/) |
+| [komako-workshop/awesome-tested-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills) | 22 | 适用于Claude Code、Cursor和Codex的807+开源UI、前端、动效、3D与视频AI设计Skills，经对比测试，每日更新视频预览并剔除无效项。 | [SAFE](https://agentskillshub.top/skill/komako-workshop/awesome-tested-design-skills/) |
 | [narenkatakam/ux-audit](https://github.com/narenkatakam/ux-audit) | 19 | 为 AI 编程助手提供设计指导：12 项原则、13 份参考文档、7 份组件检查清单。支持 Claude Code、Cursor、Codex 和 Windsur… | [SAFE](https://agentskillshub.top/skill/narenkatakam/ux-audit/) |
 | [justskill-ai/justskill-design](https://github.com/justskill-ai/justskill-design) | 18 | 用 coding agent 进行设计——这是 skill，不是产品：无需 MCP server、应用、账号、构建步骤或 npm install。 | [SAFE](https://agentskillshub.top/skill/justskill-ai/justskill-design/) |
+| [marcosnovo/unslop-design](https://github.com/marcosnovo/unslop-design) | 18 | Claude Code等 agent skill：64项设计修复、UI评分脚本和你确认的前后对比。 | [SAFE](https://agentskillshub.top/skill/marcosnovo/unslop-design/) |
 | [Shawnchee/frontend-god-mode](https://github.com/Shawnchee/frontend-god-mode) | 17 | 将前端设计 skill 集成到一个 skill 中 | [SAFE](https://agentskillshub.top/skill/Shawnchee/frontend-god-mode/) |
-| [marcosnovo/unslop-design](https://github.com/marcosnovo/unslop-design) | 17 | Claude Code等 agent skill：64项设计修复、UI评分脚本和你确认的前后对比。 | [SAFE](https://agentskillshub.top/skill/marcosnovo/unslop-design/) |
 | [LaoFeng-mouse/fantasy-mouse-ui](https://github.com/LaoFeng-mouse/fantasy-mouse-ui) | 13 | 适用于 Codex、Claude、Gemini、DeepSeek 和通用 Agents 的模型无关 Fantasy Mouse UI 设计插件 | [SAFE](https://agentskillshub.top/skill/LaoFeng-mouse/fantasy-mouse-ui/) |
 | [joepUI/motion-ref-skill](https://github.com/joepUI/motion-ref-skill) | 12 | UI 动效设计 skill，含13类111种效果；按场景生成CSS/JS代码，支持 Claude Code、Codex、OpenClaw。 | [SAFE](https://agentskillshub.top/skill/joepUI/motion-ref-skill/) |
 | [endlessYoung/gemini-frontend-design-pro](https://github.com/endlessYoung/gemini-frontend-design-pro) | 11 | Grill-me驱动、FRONTEND-SPEC门控前端设计Agent Skill，扩展gemini-frontend-design，含表面几何锁及滚动3D动效 | [SAFE](https://agentskillshub.top/skill/endlessYoung/gemini-frontend-design-pro/) |
@@ -206,9 +207,9 @@
 | [yckonnnnn/zack-design-skills](https://github.com/yckonnnnn/zack-design-skills) | 8 | 8个设计技能+60条可执行判断标准，减少网页的AI感。支持Claude Code、Cursor、Codex。 | [SAFE](https://agentskillshub.top/skill/yckonnnnn/zack-design-skills/) |
 | [e-fiuza/game-feel-ui](https://github.com/e-fiuza/game-feel-ui) | 6 | 用游戏物理与0KB Web Audio让前端动态流畅有触感，适用于Claude Code、Cursor、Codex和Windsurf的Agent skill | [SAFE](https://agentskillshub.top/skill/e-fiuza/game-feel-ui/) |
 | [OstvarH/unvibe](https://github.com/OstvarH/unvibe) | 5 | 适用于 Claude Code、Codex 和 Antigravity 的 skill，将氛围编程生成、带有 AI 感的 UI 转化为具设计感的界面。 | [SAFE](https://agentskillshub.top/skill/OstvarH/unvibe/) |
+| [layoza/layoza](https://github.com/layoza/layoza) | 5 | MCP与agent skill，让Claude Code、Cursor、Codex、OpenCode做UI/UX：设计DNA、动效及Chromium实时QA。 | [SAFE](https://agentskillshub.top/skill/layoza/layoza/) |
 | [nabinkhair42/structural-grid-skill](https://github.com/nabinkhair42/structural-grid-skill) | 5 | 面向 AI coding agent 的 Structural Grid（Exposed Grid / Rail Layout）设计系统 skill。 | [SAFE](https://agentskillshub.top/skill/nabinkhair42/structural-grid-skill/) |
 | [undsky/doudou-color-skill](https://github.com/undsky/doudou-color-skill) | 5 | 结合五行色彩哲学与现代色彩和弦，提供数字产品、品牌印刷和海报配色方案 | [SAFE](https://agentskillshub.top/skill/undsky/doudou-color-skill/) |
-| [layoza/layoza](https://github.com/layoza/layoza) | 4 | MCP与agent skill，让Claude Code、Cursor、Codex、OpenCode做UI/UX：设计DNA、动效及Chromium实时QA。 | [SAFE](https://agentskillshub.top/skill/layoza/layoza/) |
 | [yashh1323/atelier-ui](https://github.com/yashh1323/atelier-ui) | 4 | 用于 Claude Code、Cursor 与 Codex 的前端设计方案，含模块化路由、CSS 检查及无依赖 Chrome CDP 可视化测试。 | [SAFE](https://agentskillshub.top/skill/yashh1323/atelier-ui/) |
 
 <a id="type-system"></a>
@@ -224,29 +225,29 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112.5k | Claude Code、Codex、Cursor、DeepSeek Harness、OpenCode 的本地设计应用，支持生成与导出 HTML/PDF/PPT… | [SAFE](https://agentskillshub.top/skill/nexu-io/open-design/) |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112.6k | Claude Code、Codex、Cursor、DeepSeek Harness、OpenCode 的本地设计应用，支持生成与导出 HTML/PDF/PPT… | [SAFE](https://agentskillshub.top/skill/nexu-io/open-design/) |
 | [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | 5.3k | 一条命令提取网站设计系统：DTCG tokens、MCP server、多平台输出、Tailwind v4、Figma variables、shadcn/ui… | [SAFE](https://agentskillshub.top/skill/Manavarya09/design-extract/) |
 | [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) | 3.3k | Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-fr… | [SAFE](https://agentskillshub.top/skill/plugin87/ux-ui-agent-skills/) |
 | [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) | 3.3k | 基于 TypeUI 的 Chrome 扩展，可提取网站样式并为 AI 生成 DESIGN.md 文件和设计 skill | [SAFE](https://agentskillshub.top/skill/bergside/design-md-chrome/) |
 | [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) | 1.3k | 归藏设计·DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味 skill；设计系统、作品库、内容工作流、语气档案 | [SAFE](https://agentskillshub.top/skill/op7418/dsh-guizang-design/) |
 | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.3k | 在 Copilot、Claude、Codex、Cursor 中制作海报、社交帖子、幻灯片和落地页，提供 198 套设计系统、检查及 PDF/PNG/Power… | [SAFE](https://agentskillshub.top/skill/feimacode/open-design-agent-kit/) |
 | [AnxForever/stylekit](https://github.com/AnxForever/stylekit) | 1.0k | 开源 AI 生成 UI 视觉风格库：148 套风格，包含 design tokens、prompts、MCP、Agent Skill 和 npm CLI。 | [SAFE](https://agentskillshub.top/skill/AnxForever/stylekit/) |
-| [dominikmartn/hue](https://github.com/dominikmartn/hue) | 984 | 开源 skill，可学习任意品牌并生成完整设计系统。支持 Claude Code 和 Codex。助手构建的 UI 均符合品牌。 | [SAFE](https://agentskillshub.top/skill/dominikmartn/hue/) |
-| [arla6ka/design.how](https://github.com/arla6ka/design.how) | 699 | design.how 的 agent skill 与设计系统：从应用构建设计系统，用 agent 发布 UI，并在 CI 中强制执行。 | [SAFE](https://agentskillshub.top/skill/arla6ka/design.how/) |
-| [kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design) | 673 | 为 AI coding agent 提供设计系统：一条命令将公司 DESIGN.md 参考和 skill 安装到 Claude Code、Codex、Curs… | [SAFE](https://agentskillshub.top/skill/kwakseongjae/oh-my-design/) |
+| [dominikmartn/hue](https://github.com/dominikmartn/hue) | 989 | 开源 skill，可学习任意品牌并生成完整设计系统。支持 Claude Code 和 Codex。助手构建的 UI 均符合品牌。 | [SAFE](https://agentskillshub.top/skill/dominikmartn/hue/) |
+| [arla6ka/design.how](https://github.com/arla6ka/design.how) | 710 | design.how 的 agent skill 与设计系统：从应用构建设计系统，用 agent 发布 UI，并在 CI 中强制执行。 | [SAFE](https://agentskillshub.top/skill/arla6ka/design.how/) |
+| [kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design) | 675 | 为 AI coding agent 提供设计系统：一条命令将公司 DESIGN.md 参考和 skill 安装到 Claude Code、Codex、Curs… | [SAFE](https://agentskillshub.top/skill/kwakseongjae/oh-my-design/) |
 | [Railly/tinte](https://github.com/Railly/tinte) | 639 | 将设计系统编译为 Agent Plugin，提取视觉身份，生成 SKILL.md 与 tokens.css，检查绕过 tokens 的内容。 | [SAFE](https://agentskillshub.top/skill/Railly/tinte/) |
 | [marvkr/better-design](https://github.com/marvkr/better-design) | 636 | 开源 MCP server 与 shadcn/ui registry：含31个主题、设计令牌、UI原则和WCAG规则，支持 Claude Code、Curso… | [SAFE](https://agentskillshub.top/skill/marvkr/better-design/) |
 | [diego3g/craft](https://github.com/diego3g/craft) | 587 | AI agent 的设计 skill：/craft-setup 编写设计简报，/craft 根据设计系统设计并审查包含所有状态的界面。支持 Paper、Fig… | [SAFE](https://agentskillshub.top/skill/diego3g/craft/) |
 | [guiguiyan930-source/game-ui-design-workflow](https://github.com/guiguiyan930-source/game-ui-design-workflow) | 544 | 面向游戏 UI 设计的 Cursor Agent Skills 工作流，涵盖原型生成、风格切换、页面延展和组件拆解，通过 Spec-Kit 文档、视觉契约与资… | [SAFE](https://agentskillshub.top/skill/guiguiyan930-source/game-ui-design-workflow/) |
 | [skydashnet/material-design-3-ui-skill](https://github.com/skydashnet/material-design-3-ui-skill) | 497 | 用于使用 Google Material Design 3、Material You、M3 Expressive、无障碍、适配布局和语义化设计令牌设计、评审与… | [SAFE](https://agentskillshub.top/skill/skydashnet/material-design-3-ui-skill/) |
-| [arvindrk/extract-design-system](https://github.com/arvindrk/extract-design-system) | 399 | 从公开网站提取设计令牌（颜色、字体、间距、圆角、阴影），生成 JSON 和 CSS 自定义属性，可作为 Claude、Cursor、Codex 的 agent… | [SAFE](https://agentskillshub.top/skill/arvindrk/extract-design-system/) |
-| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 327 | 根据设计系统绘制 React、Vue、Svelte、React Native 和 SVG 图标库的 Agent skill。 | [SAFE](https://agentskillshub.top/skill/sergiobanhos/generate-icons/) |
+| [arvindrk/extract-design-system](https://github.com/arvindrk/extract-design-system) | 403 | 从公开网站提取设计令牌（颜色、字体、间距、圆角、阴影），生成 JSON 和 CSS 自定义属性，可作为 Claude、Cursor、Codex 的 agent… | [SAFE](https://agentskillshub.top/skill/arvindrk/extract-design-system/) |
+| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 330 | 根据设计系统绘制 React、Vue、Svelte、React Native 和 SVG 图标库的 Agent skill。 | [SAFE](https://agentskillshub.top/skill/sergiobanhos/generate-icons/) |
 | [RayVelez27/instalanding.ai](https://github.com/RayVelez27/instalanding.ai) | 303 | 免费开源的单文件 HTML 落地页、动效组件和交互体验库，无框架无依赖，面向人类和 AI 编程 agent。 | [SAFE](https://agentskillshub.top/skill/RayVelez27/instalanding.ai/) |
 | [oalanicolas/claude-design-premium](https://github.com/oalanicolas/claude-design-premium) | 282 | Claude Design 设计系统入门套件 | [SAFE](https://agentskillshub.top/skill/oalanicolas/claude-design-premium/) |
-| [uxKero/anydesign](https://github.com/uxKero/anydesign) | 270 | 分析图像、网站和 Figma 文件，生成包含令牌系统、组件清单和重建说明的结构化 design.md 的 Claude skill | [SAFE](https://agentskillshub.top/skill/uxKero/anydesign/) |
+| [uxKero/anydesign](https://github.com/uxKero/anydesign) | 271 | 分析图像、网站和 Figma 文件，生成包含令牌系统、组件清单和重建说明的结构化 design.md 的 Claude skill | [SAFE](https://agentskillshub.top/skill/uxKero/anydesign/) |
 | [redongreen/uSpec](https://github.com/redongreen/uSpec) | 252 | 由 AI agent 直接生成 UI 组件设计系统文档，可渲染到 Figma 或 .md 文件，支持 Cursor、Claude Code 和 Codex。 | [SAFE](https://agentskillshub.top/skill/redongreen/uSpec/) |
+| [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 250 | 面向 Claude、ChatGPT、Codex 和 Cursor 的开源插件，将简短回答转化为设计系统，使构建内容保持统一。 | [SAFE](https://agentskillshub.top/skill/ckryptickunal/OpenDesigner/) |
 | [southleft/story-ui](https://github.com/southleft/story-ui) | 249 | AI 驱动的 Storybook story 生成器，支持任意框架、设计系统和 LLM 提供商 | [SAFE](https://agentskillshub.top/skill/southleft/story-ui/) |
-| [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | 248 | 面向 Claude、ChatGPT、Codex 和 Cursor 的开源插件，将简短回答转化为设计系统，使构建内容保持统一。 | [SAFE](https://agentskillshub.top/skill/ckryptickunal/OpenDesigner/) |
 | [senlindesign/claude2figma](https://github.com/senlindesign/claude2figma) | 210 | Claude Code + Figma 的约束层：4 个 skill 让 AI 遵循你的 Design System。组件保持关联，tokens 保持绑定，不… | [SAFE](https://agentskillshub.top/skill/senlindesign/claude2figma/) |
 | [tsubotax/melta-ui](https://github.com/tsubotax/melta-ui) | 203 | 人类和 AI 都能读懂的设计系统，适用于 Claude Code 和 Cursor | [SAFE](https://agentskillshub.top/skill/tsubotax/melta-ui/) |
 | [Devesh-Shirsath/spotkit](https://github.com/Devesh-Shirsath/spotkit) | 183 | Spotkit：Claude Code skill，将功能描述转为统一设计系统中的极简抽象 SVG 产品插图。 | [SAFE](https://agentskillshub.top/skill/Devesh-Shirsath/spotkit/) |
@@ -279,11 +280,12 @@
 | [dgesteves/onsystem](https://github.com/dgesteves/onsystem) | 21 | 让 coding agents 遵循设计系统：检查颜色、原生元素和缺失 API，并提供修复；配置一次，monorepo 中所有应用生效。 | [SAFE](https://agentskillshub.top/skill/dgesteves/onsystem/) |
 | [Eronred/designspec](https://github.com/Eronred/designspec) | 18 | 让 AI 编写的 UI 遵循设计系统：coding agents 遵循、CI 强制执行的 tokens 和 components 规范。 | [SAFE](https://agentskillshub.top/skill/Eronred/designspec/) |
 | [mmohajer9/video-to-ui](https://github.com/mmohajer9/video-to-ui) | 16 | 将 UI 屏幕录制转为设计数据、代码修改或可运行的 React 脚手架。Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/mmohajer9/video-to-ui/) |
+| [kalilfagundes/design-system-extractor-skill](https://github.com/kalilfagundes/design-system-extractor-skill) | 12 | Claude/Antigravity/Opencode AI skill，可从任意网站逆向分析设计系统，提取颜色、字体、间距和组件，生成交互式 HTML 文档。 | [SAFE](https://agentskillshub.top/skill/kalilfagundes/design-system-extractor-skill/) |
 | [imsaif/design-with-claude](https://github.com/imsaif/design-with-claude) | 11 | dwic 是终端内的产品设计工具。运行 npx dwic-audit 检查 WCAG 对比度、令牌偏移和结构缺口，由48名设计专家修复，并跨会话记住设计决策。 | [SAFE](https://agentskillshub.top/skill/imsaif/design-with-claude/) |
-| [kalilfagundes/design-system-extractor-skill](https://github.com/kalilfagundes/design-system-extractor-skill) | 10 | Claude/Antigravity/Opencode AI skill，可从任意网站逆向分析设计系统，提取颜色、字体、间距和组件，生成交互式 HTML 文档。 | [SAFE](https://agentskillshub.top/skill/kalilfagundes/design-system-extractor-skill/) |
 | [KunalKumarkkr01/design-system-extractor](https://github.com/KunalKumarkkr01/design-system-extractor) | 8 | 用Chrome DevTools MCP逆向网站设计系统，生成design.md和截图；支持agent skill、Claude Code插件、npx安装器。 | [SAFE](https://agentskillshub.top/skill/KunalKumarkkr01/design-system-extractor/) |
 | [juanlara-aidev/macos-26-design](https://github.com/juanlara-aidev/macos-26-design) | 8 | macOS 26（Liquid Glass）可作为 Claude Code、Cursor 和 Gemini CLI 的即插即用 skill。 | [SAFE](https://agentskillshub.top/skill/juanlara-aidev/macos-26-design/) |
 | [obaid1dev/dea](https://github.com/obaid1dev/dea) | 8 | Design Engineer Anything：给 agent 任意网站，提取完整设计系统（颜色、字体、间距、动效和组件），用于按该风格构建或重设计。 | [SAFE](https://agentskillshub.top/skill/obaid1dev/dea/) |
+| [HelpraDev/helpra-design](https://github.com/HelpraDev/helpra-design) | 5 | 面向视觉界面的 AI 优先本地设计工作室与 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/HelpraDev/helpra-design/) |
 | [kenneives/design-token-bridge-mcp](https://github.com/kenneives/design-token-bridge-mcp) | 5 | 在 Tailwind、Figma、CSS 与 Material 3、SwiftUI、CSS Variables 之间转换设计令牌的 MCP server，用于… | [SAFE](https://agentskillshub.top/skill/kenneives/design-token-bridge-mcp/) |
 
 <a id="type-tool_mcp"></a>
@@ -293,7 +295,7 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 16.4k | 为 Cursor 等 AI 编程 agent 提供 Figma 布局信息的 MCP server | [SAFE](https://agentskillshub.top/skill/GLips/Figma-Context-MCP/) |
+| [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | 16.5k | 为 Cursor 等 AI 编程 agent 提供 Figma 布局信息的 MCP server | [SAFE](https://agentskillshub.top/skill/GLips/Figma-Context-MCP/) |
 | [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp) | 3.6k | 将你的设计系统作为 API。连接 AI 与 Figma，用于提取、创建和调试。 | [SAFE](https://agentskillshub.top/skill/southleft/figma-console-mcp/) |
 | [arinspunk/claude-talk-to-figma-mcp](https://github.com/arinspunk/claude-talk-to-figma-mcp) | 694 | 支持 Claude Desktop、Claude Code、Cursor、Antigravity 等 AI 工具读取、分析和修改 Figma 设计的 Mode… | [SAFE](https://agentskillshub.top/skill/arinspunk/claude-talk-to-figma-mcp/) |
 | [penpot/penpot-mcp](https://github.com/penpot/penpot-mcp) | 539 | Penpot 官方 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/penpot/penpot-mcp/) |
@@ -328,7 +330,7 @@
 | [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 7.6k | 开源 AI 原生矢量设计工具，支持并发 Agent Teams。Design-as-Code。在实时画布上将提示词转换为 UI，替代 Pencil。 | [SAFE](https://agentskillshub.top/skill/ZSeven-W/openpencil/) |
 | [nolangz/pixel2motion](https://github.com/nolangz/pixel2motion) | 2.8k | AI logo 动画 skill：把位图 logo 转成 SVG 动画、HTML 动画演示、GIF/视频预览和动效 QA 证据 | [SAFE](https://agentskillshub.top/skill/nolangz/pixel2motion/) |
 | [doop-design/doop](https://github.com/doop-design/doop) | 2.8k | Paper.design 的开源替代方案。支持人类与 AI agent 实时协作设计的多人画布，内置 MCP。 | [SAFE](https://agentskillshub.top/skill/doop-design/doop/) |
-| [oil-oil/draw-ui](https://github.com/oil-oil/draw-ui) | 580 | Claude Code skill：通过 ZenMux 使用 GPT Image 2 生成 UI 设计稿 | [SAFE](https://agentskillshub.top/skill/oil-oil/draw-ui/) |
+| [oil-oil/draw-ui](https://github.com/oil-oil/draw-ui) | 581 | Claude Code skill：通过 ZenMux 使用 GPT Image 2 生成 UI 设计稿 | [SAFE](https://agentskillshub.top/skill/oil-oil/draw-ui/) |
 | [lassejlv/loora](https://github.com/lassejlv/loora) | 145 | 可供 agent 编辑的画布设计工具。在画布上排列结构化 UI 节点，通过 MCP 连接 Claude、Codex、Cursor 或 opencode | [SAFE](https://agentskillshub.top/skill/lassejlv/loora/) |
 | [ReScienceLab/super-prototyping](https://github.com/ReScienceLab/super-prototyping) | 97 | AI agent产品验证系统：创意→Logo→产品→品牌→发布视频。桌面应用，支持 Claude Code 和 Codex 的 skill。 | [SAFE](https://agentskillshub.top/skill/ReScienceLab/super-prototyping/) |
 | [precious112/caret-desktop](https://github.com/precious112/caret-desktop) | 56 | Caret——覆盖真实代码的设计画布。点击标题重写、选颜色或拖动边缘，改动直接写入源文件。开源，可在本机运行。 | [CAUTION](https://agentskillshub.top/skill/precious112/caret-desktop/) |
@@ -348,15 +350,15 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 20.1k | 面向 Opus 5.5 动态视频的开源全栈工作室。逆向分析任意视频。用 HTML 重制、编辑和渲染视频。BYOA + BYOK · Motion.md · 图… | [SAFE](https://agentskillshub.top/skill/nexu-io/openmotion/) |
-| [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 9.4k | 面向 Claude、Gemini CLI、Codex 等 AI agent 的徽标设计 skill：原则、流程、SVG 制作、测试工具及 1,400+ 个徽标… | [SAFE](https://agentskillshub.top/skill/kaankiziltug/logo-design-skill/) |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 20.2k | 面向 Opus 5.5 动态视频的开源全栈工作室。逆向分析任意视频。用 HTML 重制、编辑和渲染视频。BYOA + BYOK · Motion.md · 图… | [SAFE](https://agentskillshub.top/skill/nexu-io/openmotion/) |
+| [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 9.5k | 面向 Claude、Gemini CLI、Codex 等 AI agent 的徽标设计 skill：原则、流程、SVG 制作、测试工具及 1,400+ 个徽标… | [SAFE](https://agentskillshub.top/skill/kaankiziltug/logo-design-skill/) |
 | [yanliudesign/mono-color-skill](https://github.com/yanliudesign/mono-color-skill) | 3.9k | 单色编辑印刷图像 skill——暖色纸张、半色调摄影、灵活留白与克制排版。 | [SAFE](https://agentskillshub.top/skill/yanliudesign/mono-color-skill/) |
 | [op7418/logo-generator-skill](https://github.com/op7418/logo-generator-skill) | 2.5k | logo-generator-skill | [SAFE](https://agentskillshub.top/skill/op7418/logo-generator-skill/) |
 | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | 2.1k | 一个 Claude skill，以统一风格绘制动态图标，支持悬停动效或静态 SVG。 | [SAFE](https://agentskillshub.top/skill/kubai087/kubai-icons/) |
 | [joeseesun/qiaomu-mondo-poster-design](https://github.com/joeseesun/qiaomu-mondo-poster-design) | 1.5k | 生成海报、书籍封面、专辑封面等设计作品，支持电影海报、读书笔记、公众号封面和小红书配图。含AI提示词优化、风格对比、图生图，默认9:16竖版。 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-mondo-poster-design/) |
-| [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | 893 | 适用于 Claude Code、Codex 和 Cursor 的图标 skill，可匹配应用图标或从头绘制清晰的自定义图标集。 | [SAFE](https://agentskillshub.top/skill/Jaksenc/icon-design/) |
+| [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | 946 | 适用于 Claude Code、Codex 和 Cursor 的图标 skill，可匹配应用图标或从头绘制清晰的自定义图标集。 | [SAFE](https://agentskillshub.top/skill/Jaksenc/icon-design/) |
 | [neonwatty/logo-designer-skill](https://github.com/neonwatty/logo-designer-skill) | 232 | 用于通过引导式探索和迭代创建及优化 SVG 标志的 agent skill。 | [SAFE](https://agentskillshub.top/skill/neonwatty/logo-designer-skill/) |
-| [dososo/blcaptain-style-skill](https://github.com/dososo/blcaptain-style-skill) | 194 | 图文卡片生成 Skill：内容→海报级组图（小红书3:4/公众号封面）；1引擎+3种视觉语言：静纸 Still Paper、实证 Signal Proof、图… | [SAFE](https://agentskillshub.top/skill/dososo/blcaptain-style-skill/) |
+| [dososo/blcaptain-style-skill](https://github.com/dososo/blcaptain-style-skill) | 195 | 图文卡片生成 Skill：内容→海报级组图（小红书3:4/公众号封面）；1引擎+3种视觉语言：静纸 Still Paper、实证 Signal Proof、图… | [SAFE](https://agentskillshub.top/skill/dososo/blcaptain-style-skill/) |
 | [SpaceZephyr/design-buddy](https://github.com/SpaceZephyr/design-buddy) | 190 | Design Buddy：用于品牌设计系统、GPT-image-2 图像、图表、信息图、Logo、幻灯片、微信排版和社交图片的视觉制作 Agent Skills | [SAFE](https://agentskillshub.top/skill/SpaceZephyr/design-buddy/) |
 | [dacnay816y62-hub/fantasy-dongfang-jianyuehaibao](https://github.com/dacnay816y62-hub/fantasy-dongfang-jianyuehaibao) | 133 | 东方文化编辑海报 v2 Codex skill：Image 2 出图、中文标题精炼、真实文化物证、A/B/C 测试 | [SAFE](https://agentskillshub.top/skill/dacnay816y62-hub/fantasy-dongfang-jianyuehaibao/) |
 | [luji12/daily-photo-playground](https://github.com/luji12/daily-photo-playground) | 82 | 将日常照片重构为3:4高饱和情绪化编辑海报的 Codex skill | [SAFE](https://agentskillshub.top/skill/luji12/daily-photo-playground/) |
@@ -364,7 +366,7 @@
 | [beyondtahir/beyondartist](https://github.com/beyondtahir/beyondartist) | 74 | AI design skill for freelancers, content creators and digital marketers. Think like a designer. Execute like an artist. | [SAFE](https://agentskillshub.top/skill/beyondtahir/beyondartist/) |
 | [webkubor/logo-brand-designer](https://github.com/webkubor/logo-brand-designer) | 68 | 为项目设计/重设计/验收品牌标识的 AI agent skill，交付 design token、设计理念、透明底 1:1 SVG、离线评审页与真实截图。 | [SAFE](https://agentskillshub.top/skill/webkubor/logo-brand-designer/) |
 | [howardz27/poster-generator-skill](https://github.com/howardz27/poster-generator-skill) | 55 | 将原始文本转换为 20 种视觉风格海报的 Agent Skill，支持 Claude Code 和 Codex。 | [SAFE](https://agentskillshub.top/skill/howardz27/poster-generator-skill/) |
-| [carrapido/rob-janoff-design](https://github.com/carrapido/rob-janoff-design) | 20 | 徽标设计 Agent Skill：用 Rob Janoff 方法设计、评审和更新徽标，生成3个黄金级数单色SVG方案，展示前按256、48、16 px测量渲染。 | [SAFE](https://agentskillshub.top/skill/carrapido/rob-janoff-design/) |
+| [carrapido/rob-janoff-design](https://github.com/carrapido/rob-janoff-design) | 21 | 徽标设计 Agent Skill：用 Rob Janoff 方法设计、评审和更新徽标，生成3个黄金级数单色SVG方案，展示前按256、48、16 px测量渲染。 | [SAFE](https://agentskillshub.top/skill/carrapido/rob-janoff-design/) |
 | [dabodamjan/poster-maker](https://github.com/dabodamjan/poster-maker) | 17 | Claude Code 的 AI 传单和海报生成器，描述设计即可获取可编辑 HTML/CSS，并导出高清 PNG 或 PDF。 | [SAFE](https://agentskillshub.top/skill/dabodamjan/poster-maker/) |
 | [bhesaniaaarish/glass-design-skills](https://github.com/bhesaniaaarish/glass-design-skills) | 10 | AI agent玻璃设计skill：16主题、可编辑PowerPoint、Word、海报图表，面向Claude、Claude Code、Cursor、Codex | [SAFE](https://agentskillshub.top/skill/bhesaniaaarish/glass-design-skills/) |
 
@@ -382,8 +384,8 @@
 |---|---:|---|---|
 | [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) | 3.7k | 设计技能集合：用于设计的 agentic skills、commands 和 plugins，涵盖研究、系统、UI、交互和交付。 | [SAFE](https://agentskillshub.top/skill/Owl-Listener/designer-skills/) |
 | [kylezantos/design-motion-principles](https://github.com/kylezantos/design-motion-principles) | 1.7k | 用于动效设计审查的 Claude Code skill，基于 Emil Kowalski、Jakub Krehel 和 Jhey Tompkins 训练，提供… | [SAFE](https://agentskillshub.top/skill/kylezantos/design-motion-principles/) |
-| [amirmushichge/brand-system-skill](https://github.com/amirmushichge/brand-system-skill) | 207 | 由 agent 引导的开源创意指导工作流，通过 Lovart Agent 将单一视觉参考转化为连贯的品牌系统。 | [SAFE](https://agentskillshub.top/skill/amirmushichge/brand-system-skill/) |
-| [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | 192 | 审查并重写 AI 生成的前端，去除紫色渐变、奶油+陶土色和单色默认样式。附零依赖扫描器，是 avoid-ai-writing 的设计对应工具。 | [SAFE](https://agentskillshub.top/skill/funboy322/avoid-ai-design/) |
+| [amirmushichge/brand-system-skill](https://github.com/amirmushichge/brand-system-skill) | 208 | 由 agent 引导的开源创意指导工作流，通过 Lovart Agent 将单一视觉参考转化为连贯的品牌系统。 | [SAFE](https://agentskillshub.top/skill/amirmushichge/brand-system-skill/) |
+| [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | 193 | 审查并重写 AI 生成的前端，去除紫色渐变、奶油+陶土色和单色默认样式。附零依赖扫描器，是 avoid-ai-writing 的设计对应工具。 | [SAFE](https://agentskillshub.top/skill/funboy322/avoid-ai-design/) |
 | [evidence-codes/loom](https://github.com/evidence-codes/loom) | 8 | 面向 AI 网站的设计工作流：真实截图、设计采用、沉淀规范、安全预览；基于 impeccable 适配 Claude Code。 | [SAFE](https://agentskillshub.top/skill/evidence-codes/loom/) |
 | [makim-414/taster](https://github.com/makim-414/taster) | 5 | 查找前端中的 AI 低质代码，替换为更优模式，或在构建时避开它。面向编程 agent 的 Skill、MCP 和组件注册表。 | [SAFE](https://agentskillshub.top/skill/makim-414/taster/) |
 
@@ -401,4 +403,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-16。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-17。
