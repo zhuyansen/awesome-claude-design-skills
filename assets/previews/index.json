@@ -99,15 +99,15 @@
   "file": "beyondtahir__beyondartist.jpg",
   "still": "beyondtahir__beyondartist.jpg"
  },
- "bhesaniaaarish/glass-design-skills": {
-  "repo": "bhesaniaaarish/glass-design-skills",
-  "url": "https://raw.githubusercontent.com/bhesaniaaarish/glass-design-skills/HEAD/docs/roulette.gif",
-  "alt": "Theme roulette: the same layout in all sixteen glass themes",
-  "score": 2.55,
-  "type": "image/gif",
-  "bytes": 2608011,
-  "file": "bhesaniaaarish__glass-design-skills.gif",
-  "still": "bhesaniaaarish__glass-design-skills.jpg"
+ "brendanciccone/storysync": {
+  "repo": "brendanciccone/storysync",
+  "url": "https://raw.githubusercontent.com/brendanciccone/storysync/HEAD/assets/screenshot.webp",
+  "alt": "Illustration: Claude Code runs /storysync-push, which pushes the Button componen",
+  "score": -2.65,
+  "type": "image/webp",
+  "bytes": 124626,
+  "file": "brendanciccone__storysync.jpg",
+  "still": "brendanciccone__storysync.jpg"
  },
  "byadityaraj/designmd": {
   "repo": "byadityaraj/designmd",
@@ -119,6 +119,16 @@
   "file": "byadityaraj__designmd.jpg",
   "still": "byadityaraj__designmd.jpg"
  },
+ "cheesesocrates/dopedesign": {
+  "repo": "cheesesocrates/dopedesign",
+  "url": "https://raw.githubusercontent.com/cheesesocrates/dopedesign/HEAD/media/preview.jpg",
+  "alt": "I one-shotted this website with /dopedesign",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 126076,
+  "file": "cheesesocrates__dopedesign.jpg",
+  "still": "cheesesocrates__dopedesign.jpg"
+ },
  "ckryptickunal/OpenDesigner": {
   "repo": "ckryptickunal/OpenDesigner",
   "url": "https://raw.githubusercontent.com/ckryptickunal/OpenDesigner/HEAD/brand/kit/readme/works-in.png",
@@ -128,6 +138,16 @@
   "bytes": 25617,
   "file": "ckryptickunal__OpenDesigner.jpg",
   "still": "ckryptickunal__OpenDesigner.jpg"
+ },
+ "delevski/finesse": {
+  "repo": "delevski/finesse",
+  "url": "https://raw.githubusercontent.com/delevski/finesse/HEAD/docs/assets/demo.gif",
+  "alt": "demo",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 3546060,
+  "file": "delevski__finesse.gif",
+  "still": "delevski__finesse.jpg"
  },
  "diegomarino/tui-design": {
   "repo": "diegomarino/tui-design",
